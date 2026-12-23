@@ -1,0 +1,15 @@
+### запуск 1
+Platform name: NVIDIA CUDA
+Device name: NVIDIA GeForce RTX 3050 Ti Laptop GPU
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out
+             filter              4337us              2426us               907us               870us               648us
+### запуск 2
+Platform name: NVIDIA CUDA
+Device name: NVIDIA GeForce RTX 3050 Ti Laptop GPU
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out
+             filter              4305us              2445us               899us               855us               689us
+### запуск 3
+Platform name: NVIDIA CUDA
+Device name: NVIDIA GeForce RTX 3050 Ti Laptop GPU
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out
+             filter              4285us              2432us               909us               857us               665us

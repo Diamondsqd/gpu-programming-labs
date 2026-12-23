@@ -1,0 +1,18 @@
+### запуск 1
+Platform name: Intel(R) OpenCL Graphics
+Device name: Intel(R) UHD Graphics
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out    OpenMP bandwidth    OpenCL bandwidth
+             reduce              2431us             14097us              8681us              4644us               771us         17.2534GB/s         9.03166GB/s
+     scan-inclusive             13013us             26210us              4820us             17341us              4048us         6.44633GB/s         4.83744GB/s
+### запуск 2
+Platform name: Intel(R) OpenCL Graphics
+Device name: Intel(R) UHD Graphics
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out    OpenMP bandwidth    OpenCL bandwidth
+             reduce              2434us             12736us              8060us              4631us                44us         17.2321GB/s         9.05702GB/s
+     scan-inclusive             12507us             25359us              5150us             16873us              3336us         6.70713GB/s         4.97162GB/s
+### запуск 3
+Platform name: Intel(R) OpenCL Graphics
+Device name: Intel(R) UHD Graphics
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out    OpenMP bandwidth    OpenCL bandwidth
+             reduce              2375us             12512us              7971us              4519us                21us         17.6602GB/s         9.28149GB/s
+     scan-inclusive             13342us             25713us              5334us             16887us              3491us         6.28737GB/s         4.96749GB/s

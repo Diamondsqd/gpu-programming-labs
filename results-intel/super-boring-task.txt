@@ -1,0 +1,21 @@
+### запуск 1
+Platform name: Intel(R) OpenCL Graphics
+Device name: Intel(R) UHD Graphics
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out    OpenMP bandwidth    OpenCL bandwidth
+vector-times-vector              7123us             48343us             27433us              1602us             19307us         52.9956GB/s         235.635GB/s
+matrix-times-vector             17190us            165435us            133450us             31936us                47us         73.2133GB/s         39.4081GB/s
+matrix-times-matrix            392395us             70633us              2476us             67720us               437us       0.0962009GB/s        0.557424GB/s
+### запуск 2
+Platform name: Intel(R) OpenCL Graphics
+Device name: Intel(R) UHD Graphics
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out    OpenMP bandwidth    OpenCL bandwidth
+vector-times-vector              7186us             31789us             16203us               267us             15319us         52.5309GB/s         1413.81GB/s
+matrix-times-vector             19981us            132039us            100513us             31500us                25us         62.9867GB/s         39.9536GB/s
+matrix-times-matrix            440922us             70362us              2361us             67546us               454us       0.0856132GB/s         0.55886GB/s
+### запуск 3
+Platform name: Intel(R) OpenCL Graphics
+Device name: Intel(R) UHD Graphics
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out    OpenMP bandwidth    OpenCL bandwidth
+vector-times-vector              7527us             31372us             17315us               279us             13777us         50.1511GB/s            1353GB/s
+matrix-times-vector             16544us            133631us            101169us             32417us                44us         76.0721GB/s         38.8234GB/s
+matrix-times-matrix            436811us             70395us              2328us             67318us               748us       0.0864189GB/s        0.560752GB/s

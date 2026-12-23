@@ -1,0 +1,6 @@
+build/
+*.o
+out.ppm
+out.ogv
+results*/tmp/
+__pycache__/

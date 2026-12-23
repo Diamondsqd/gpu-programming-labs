@@ -1,0 +1,15 @@
+### запуск 1
+Platform name: Intel(R) OpenCL Graphics
+Device name: Intel(R) UHD Graphics
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out
+             filter              5211us              5776us              1347us              3866us               563us
+### запуск 2
+Platform name: Intel(R) OpenCL Graphics
+Device name: Intel(R) UHD Graphics
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out
+             filter              5183us              5540us              1309us              3671us               560us
+### запуск 3
+Platform name: Intel(R) OpenCL Graphics
+Device name: Intel(R) UHD Graphics
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out
+             filter              5234us              5569us              1262us              3740us               565us

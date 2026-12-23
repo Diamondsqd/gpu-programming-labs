@@ -1,0 +1,180 @@
+=== platform=NVIDIA copy=map program=super-boring-task run=1
+Device name: NVIDIA GeForce RTX 3050 Ti Laptop GPU
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out    OpenMP bandwidth    OpenCL bandwidth
+vector-times-vector              7538us             66814us             47474us               304us             19035us         50.0779GB/s         1241.73GB/s
+matrix-times-vector             17855us            284293us            279056us              4764us               471us         70.4865GB/s         264.177GB/s
+matrix-times-matrix            430617us             11403us              5562us              3787us              2054us        0.087662GB/s         9.96798GB/s
+=== platform=NVIDIA copy=map program=super-boring-task run=2
+Device name: NVIDIA GeForce RTX 3050 Ti Laptop GPU
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out    OpenMP bandwidth    OpenCL bandwidth
+vector-times-vector              7403us             62927us             44348us               409us             18169us         50.9911GB/s         922.952GB/s
+matrix-times-vector             27004us            274197us            270422us              3296us               478us         46.6056GB/s         381.838GB/s
+matrix-times-matrix            612162us             13929us              7104us              3978us              2846us       0.0616646GB/s         9.48938GB/s
+=== platform=NVIDIA copy=map program=super-boring-task run=3
+Device name: NVIDIA GeForce RTX 3050 Ti Laptop GPU
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out    OpenMP bandwidth    OpenCL bandwidth
+vector-times-vector              9143us             65147us             46459us               340us             18347us          41.287GB/s         1110.26GB/s
+matrix-times-vector             20081us            216173us            211683us              3925us               564us          62.673GB/s         320.646GB/s
+matrix-times-matrix            425260us             11329us              5527us              3693us              2108us       0.0887663GB/s         10.2217GB/s
+=== platform=NVIDIA copy=map program=reduce-scan run=1
+Device name: NVIDIA GeForce RTX 3050 Ti Laptop GPU
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out    OpenMP bandwidth    OpenCL bandwidth
+             reduce              2494us             21924us             20764us              1100us                59us         16.8176GB/s           38.13GB/s
+     scan-inclusive             13257us             40713us             21029us              4086us             15597us         6.32768GB/s         20.5301GB/s
+=== platform=NVIDIA copy=map program=reduce-scan run=2
+Device name: NVIDIA GeForce RTX 3050 Ti Laptop GPU
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out    OpenMP bandwidth    OpenCL bandwidth
+             reduce              2506us             22501us             21367us              1062us                70us          16.737GB/s         39.4944GB/s
+     scan-inclusive             12853us             39996us             20381us              4089us             15526us         6.52658GB/s         20.5151GB/s
+=== platform=NVIDIA copy=map program=reduce-scan run=3
+Device name: NVIDIA GeForce RTX 3050 Ti Laptop GPU
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out    OpenMP bandwidth    OpenCL bandwidth
+             reduce              2432us             22574us             20848us              1662us                63us         17.2463GB/s         25.2365GB/s
+     scan-inclusive             14020us             40418us             20834us              3500us             16083us         5.98332GB/s         23.9675GB/s
+=== platform=NVIDIA copy=map program=filter run=1
+Device name: NVIDIA GeForce RTX 3050 Ti Laptop GPU
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out
+             filter              5815us              4781us              2841us              1130us               809us
+=== platform=NVIDIA copy=map program=filter run=2
+Device name: NVIDIA GeForce RTX 3050 Ti Laptop GPU
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out
+             filter              5497us              4557us              2781us               957us               817us
+=== platform=NVIDIA copy=map program=filter run=3
+Device name: NVIDIA GeForce RTX 3050 Ti Laptop GPU
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out
+             filter              5533us              5204us              2710us              1623us               870us
+=== platform=NVIDIA copy=write program=super-boring-task run=1
+Device name: NVIDIA GeForce RTX 3050 Ti Laptop GPU
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out    OpenMP bandwidth    OpenCL bandwidth
+vector-times-vector              7329us             57218us             41186us               301us             15730us          51.506GB/s         1254.11GB/s
+matrix-times-vector             20035us             62168us             58264us              3811us                93us         62.8169GB/s         330.238GB/s
+matrix-times-matrix            396598us              7662us              2217us              4663us               782us       0.0951814GB/s         8.09538GB/s
+=== platform=NVIDIA copy=write program=super-boring-task run=2
+Device name: NVIDIA GeForce RTX 3050 Ti Laptop GPU
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out    OpenMP bandwidth    OpenCL bandwidth
+vector-times-vector              7427us             78106us             58865us               508us             18731us         50.8264GB/s         743.085GB/s
+matrix-times-vector             19900us             72244us             69601us              2530us               112us         63.2431GB/s         497.445GB/s
+matrix-times-matrix            397163us              7036us              2456us              3807us               772us        0.095046GB/s         9.91561GB/s
+=== platform=NVIDIA copy=write program=super-boring-task run=3
+Device name: NVIDIA GeForce RTX 3050 Ti Laptop GPU
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out    OpenMP bandwidth    OpenCL bandwidth
+vector-times-vector              7356us             56724us             40943us               316us             15464us         51.3169GB/s         1194.58GB/s
+matrix-times-vector             19709us             62906us             59583us              3230us                93us          63.856GB/s          389.64GB/s
+matrix-times-matrix            384167us              8258us              2367us              5119us               772us       0.0982613GB/s         7.37424GB/s
+=== platform=NVIDIA copy=write program=reduce-scan run=1
+Device name: NVIDIA GeForce RTX 3050 Ti Laptop GPU
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out    OpenMP bandwidth    OpenCL bandwidth
+             reduce              2354us              7939us              6898us               993us                48us         17.8178GB/s         42.2387GB/s
+     scan-inclusive             13363us             16695us              6749us              3951us              5994us         6.27749GB/s         21.2316GB/s
+=== platform=NVIDIA copy=write program=reduce-scan run=2
+Device name: NVIDIA GeForce RTX 3050 Ti Laptop GPU
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out    OpenMP bandwidth    OpenCL bandwidth
+             reduce              2389us              7579us              6515us              1020us                44us         17.5567GB/s         41.1206GB/s
+     scan-inclusive             13375us             18017us              6471us              4666us              6880us         6.27186GB/s         17.9782GB/s
+=== platform=NVIDIA copy=write program=reduce-scan run=3
+Device name: NVIDIA GeForce RTX 3050 Ti Laptop GPU
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out    OpenMP bandwidth    OpenCL bandwidth
+             reduce              2466us              7769us              6407us              1318us                43us         17.0085GB/s         31.8232GB/s
+     scan-inclusive             13048us             15496us              6389us              3443us              5663us         6.42904GB/s         24.3642GB/s
+=== platform=NVIDIA copy=write program=filter run=1
+Device name: NVIDIA GeForce RTX 3050 Ti Laptop GPU
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out
+             filter              5937us              3253us              1254us              1093us               905us
+=== platform=NVIDIA copy=write program=filter run=2
+Device name: NVIDIA GeForce RTX 3050 Ti Laptop GPU
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out
+             filter              5517us              3137us              1253us              1026us               857us
+=== platform=NVIDIA copy=write program=filter run=3
+Device name: NVIDIA GeForce RTX 3050 Ti Laptop GPU
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out
+             filter              5543us              2958us              1227us               905us               825us
+=== platform=Intel copy=map program=super-boring-task run=1
+Device name: Intel(R) UHD Graphics
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out    OpenMP bandwidth    OpenCL bandwidth
+vector-times-vector              7348us             32759us             18023us              1409us             13326us         51.3728GB/s         267.912GB/s
+matrix-times-vector             17580us            126431us             95743us             30630us                57us         71.5891GB/s         41.0884GB/s
+matrix-times-matrix            455329us             70228us              2593us             67168us               467us       0.0829043GB/s        0.562005GB/s
+=== platform=Intel copy=map program=super-boring-task run=2
+Device name: Intel(R) UHD Graphics
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out    OpenMP bandwidth    OpenCL bandwidth
+vector-times-vector              7339us             31934us             17159us               302us             14472us         51.4358GB/s         1249.96GB/s
+matrix-times-vector             16794us            110997us             81449us             29522us                25us         74.9397GB/s         42.6305GB/s
+matrix-times-matrix            466846us             69967us              2188us             67278us               500us       0.0808591GB/s        0.561086GB/s
+=== platform=Intel copy=map program=super-boring-task run=3
+Device name: Intel(R) UHD Graphics
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out    OpenMP bandwidth    OpenCL bandwidth
+vector-times-vector              8094us             30316us             16659us               328us             13328us         46.6379GB/s         1150.88GB/s
+matrix-times-vector             17873us            111579us             82204us             29321us                53us         70.4155GB/s         42.9227GB/s
+matrix-times-matrix            393640us             70462us              2518us             67483us               461us       0.0958966GB/s        0.559381GB/s
+=== platform=Intel copy=map program=reduce-scan run=1
+Device name: Intel(R) UHD Graphics
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out    OpenMP bandwidth    OpenCL bandwidth
+             reduce              2617us             13366us              8822us              4518us                25us         16.0271GB/s         9.28354GB/s
+     scan-inclusive             13536us             26101us              5099us             17386us              3615us         6.19726GB/s         4.82492GB/s
+=== platform=Intel copy=map program=reduce-scan run=2
+Device name: Intel(R) UHD Graphics
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out    OpenMP bandwidth    OpenCL bandwidth
+             reduce              2463us             12735us              8201us              4514us                19us         17.0292GB/s         9.29177GB/s
+     scan-inclusive             13613us             25713us              4825us             17497us              3390us          6.1622GB/s         4.79431GB/s
+=== platform=Intel copy=map program=reduce-scan run=3
+Device name: Intel(R) UHD Graphics
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out    OpenMP bandwidth    OpenCL bandwidth
+             reduce              2468us             13475us              8706us              4733us                36us         16.9947GB/s         8.86183GB/s
+     scan-inclusive             13016us             25744us              5140us             17254us              3349us         6.44484GB/s         4.86183GB/s
+=== platform=Intel copy=map program=filter run=1
+Device name: Intel(R) UHD Graphics
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out
+             filter              5818us              6204us              1312us              4315us               576us
+=== platform=Intel copy=map program=filter run=2
+Device name: Intel(R) UHD Graphics
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out
+             filter              5633us              5605us              1282us              3758us               564us
+=== platform=Intel copy=map program=filter run=3
+Device name: Intel(R) UHD Graphics
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out
+             filter              5582us              5736us              1333us              3823us               579us
+=== platform=Intel copy=write program=super-boring-task run=1
+Device name: Intel(R) UHD Graphics
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out    OpenMP bandwidth    OpenCL bandwidth
+vector-times-vector              7550us             30441us             16699us               287us             13454us         49.9983GB/s         1315.29GB/s
+matrix-times-vector             19640us            116877us             87243us             29588us                45us         64.0803GB/s         42.5354GB/s
+matrix-times-matrix            504670us             70006us              2330us             67241us               434us       0.0747989GB/s        0.561395GB/s
+=== platform=Intel copy=write program=super-boring-task run=2
+Device name: Intel(R) UHD Graphics
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out    OpenMP bandwidth    OpenCL bandwidth
+vector-times-vector              7452us             30287us             16930us               264us             13092us         50.6558GB/s         1429.88GB/s
+matrix-times-vector             16035us            116828us             86240us             30546us                41us         78.4869GB/s         41.2014GB/s
+matrix-times-matrix            407379us             71259us              3522us             67216us               520us       0.0926624GB/s        0.561603GB/s
+=== platform=Intel copy=write program=super-boring-task run=3
+Device name: Intel(R) UHD Graphics
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out    OpenMP bandwidth    OpenCL bandwidth
+vector-times-vector              7906us             33012us             18202us               323us             14486us         47.7469GB/s         1168.69GB/s
+matrix-times-vector             16336us            114497us             84529us             29926us                41us         77.0407GB/s          42.055GB/s
+matrix-times-matrix            474351us             71028us              2529us             68074us               424us       0.0795798GB/s        0.554525GB/s
+=== platform=Intel copy=write program=reduce-scan run=1
+Device name: Intel(R) UHD Graphics
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out    OpenMP bandwidth    OpenCL bandwidth
+             reduce              2452us             13819us              8998us              4802us                18us         17.1056GB/s         8.73449GB/s
+     scan-inclusive             13924us             25821us              4900us             17413us              3507us         6.02457GB/s         4.81744GB/s
+=== platform=Intel copy=write program=reduce-scan run=2
+Device name: Intel(R) UHD Graphics
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out    OpenMP bandwidth    OpenCL bandwidth
+             reduce              2722us             13642us              8819us              4805us                17us         15.4089GB/s         8.72904GB/s
+     scan-inclusive             13275us             25772us              5098us             17347us              3326us          6.3191GB/s         4.83577GB/s
+=== platform=Intel copy=write program=reduce-scan run=3
+Device name: Intel(R) UHD Graphics
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out    OpenMP bandwidth    OpenCL bandwidth
+             reduce              2416us             13131us              8388us              4732us                11us         17.3605GB/s          8.8637GB/s
+     scan-inclusive             12974us             25675us              5103us             17195us              3376us         6.46571GB/s         4.87852GB/s
+=== platform=Intel copy=write program=filter run=1
+Device name: Intel(R) UHD Graphics
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out
+             filter              5260us              5877us              1291us              3993us               592us
+=== platform=Intel copy=write program=filter run=2
+Device name: Intel(R) UHD Graphics
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out
+             filter              5598us              5680us              1202us              3872us               605us
+=== platform=Intel copy=write program=filter run=3
+Device name: Intel(R) UHD Graphics
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out
+             filter              5794us              5930us              1437us              3844us               649us

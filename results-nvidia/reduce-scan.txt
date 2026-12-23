@@ -1,0 +1,18 @@
+### запуск 1
+Platform name: NVIDIA CUDA
+Device name: NVIDIA GeForce RTX 3050 Ti Laptop GPU
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out    OpenMP bandwidth    OpenCL bandwidth
+             reduce              1985us              6496us              5784us               675us                36us           21.13GB/s         62.1378GB/s
+     scan-inclusive             10626us             13251us              5630us              2863us              4758us         7.89442GB/s         29.3001GB/s
+### запуск 2
+Platform name: NVIDIA CUDA
+Device name: NVIDIA GeForce RTX 3050 Ti Laptop GPU
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out    OpenMP bandwidth    OpenCL bandwidth
+             reduce              2056us              6335us              5543us               755us                35us         20.4003GB/s         55.5537GB/s
+     scan-inclusive             10544us             13170us              5664us              2894us              4610us         7.95581GB/s         28.9862GB/s
+### запуск 3
+Platform name: NVIDIA CUDA
+Device name: NVIDIA GeForce RTX 3050 Ti Laptop GPU
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out    OpenMP bandwidth    OpenCL bandwidth
+             reduce              1843us              6261us              5527us               696us                37us          22.758GB/s          60.263GB/s
+     scan-inclusive             10522us             13041us              5580us              2878us              4583us         7.97245GB/s         29.1474GB/s

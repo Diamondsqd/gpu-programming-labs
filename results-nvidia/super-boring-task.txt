@@ -1,0 +1,21 @@
+### запуск 1
+Platform name: NVIDIA CUDA
+Device name: NVIDIA GeForce RTX 3050 Ti Laptop GPU
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out    OpenMP bandwidth    OpenCL bandwidth
+vector-times-vector              6218us             49006us             35817us               211us             12976us         60.7088GB/s         1789.04GB/s
+matrix-times-vector             12566us             53770us             51307us              2412us                51us         100.154GB/s         521.781GB/s
+matrix-times-matrix            290784us              5577us              1731us              3274us               571us        0.129817GB/s         11.5299GB/s
+### запуск 2
+Platform name: NVIDIA CUDA
+Device name: NVIDIA GeForce RTX 3050 Ti Laptop GPU
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out    OpenMP bandwidth    OpenCL bandwidth
+vector-times-vector              6482us             49307us             35534us               177us             13596us         58.2362GB/s          2132.7GB/s
+matrix-times-vector             12805us             52899us             50443us              2410us                45us         98.2848GB/s         522.215GB/s
+matrix-times-matrix            284699us              5746us              1775us              3378us               592us        0.132592GB/s         11.1749GB/s
+### запуск 3
+Platform name: NVIDIA CUDA
+Device name: NVIDIA GeForce RTX 3050 Ti Laptop GPU
+           function              OpenMP        OpenCL total      OpenCL copy-in       OpenCL kernel     OpenCL copy-out    OpenMP bandwidth    OpenCL bandwidth
+vector-times-vector              6059us             49006us             35379us               173us             13453us         62.3019GB/s         2182.01GB/s
+matrix-times-vector             12029us             54984us             52505us              2416us                62us         104.625GB/s         520.918GB/s
+matrix-times-matrix            297883us              5542us              1720us              3266us               555us        0.126723GB/s         11.5581GB/s
